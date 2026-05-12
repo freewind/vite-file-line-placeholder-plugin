@@ -1,0 +1,38 @@
+{
+  "name": "vite-file-line-placeholder-plugin",
+  "version": "0.0.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "prepare": "pnpm build",
+    "demo:install": "pnpm --dir demo install",
+    "demo:dev": "pnpm build && pnpm --dir demo dev",
+    "demo:build": "pnpm build && pnpm --dir demo build"
+  },
+  "peerDependencies": {
+    "vite": "^6.4.2"
+  },
+  "dependencies": {
+    "@babel/parser": "^7.28.5",
+    "@babel/traverse": "^7.28.5",
+    "magic-string": "^0.30.21"
+  },
+  "devDependencies": {
+    "@babel/types": "^7.29.0",
+    "@types/babel__traverse": "^7.28.0",
+    "@types/node": "^24.12.2",
+    "typescript": "~6.0.2",
+    "vite": "^6.4.2"
+  }
+}
