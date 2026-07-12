@@ -57,7 +57,7 @@ demo 在 [demo](./demo)。
 ## 发布
 
 ```bash
-pnpm push
+pnpm release:npm
 ```
 
 默认 `patch` bump → `pnpm version patch` → `pnpm publish --no-git-checks`

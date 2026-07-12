@@ -20,7 +20,7 @@
     "demo:dev": "pnpm build && pnpm --dir demo dev",
     "demo:build": "pnpm build && pnpm --dir demo build",
     "prepublishOnly": "pnpm build",
-    "push": "node ./scripts/push.mjs"
+    "release:npm": "node ./scripts/push.mjs"
   },
   "peerDependencies": {
     "vite": "^6.4.2"
