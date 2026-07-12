@@ -18,7 +18,9 @@
     "prepare": "pnpm build",
     "demo:install": "pnpm --dir demo install",
     "demo:dev": "pnpm build && pnpm --dir demo dev",
-    "demo:build": "pnpm build && pnpm --dir demo build"
+    "demo:build": "pnpm build && pnpm --dir demo build",
+    "prepublishOnly": "pnpm build",
+    "push": "node ./scripts/push.mjs"
   },
   "peerDependencies": {
     "vite": "^6.4.2"
@@ -34,5 +36,27 @@
     "@types/node": "^24.12.2",
     "typescript": "~6.0.2",
     "vite": "^6.4.2"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/freewind/vite-file-line-placeholder-plugin.git"
+  },
+  "homepage": "https://github.com/freewind/vite-file-line-placeholder-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/freewind/vite-file-line-placeholder-plugin/issues"
+  },
+  "keywords": [
+    "vite",
+    "vite-plugin",
+    "plugin",
+    "placeholder",
+    "typescript"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "description": "Vite plugin that replaces $FL$ placeholders with source file coordinates"
 }
